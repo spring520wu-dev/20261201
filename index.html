@@ -1,0 +1,18 @@
+<!DOCTYPE html> <!-- 宣告文件類型為 HTML5 -->
+<html lang="zh-TW"> <!-- 設定網頁語言為繁體中文 -->
+<head> <!-- 網頁標頭區塊開始 -->
+  <meta charset="UTF-8"> <!-- 設定字元編碼為 UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 設定響應式視口比例 -->
+  <title>Three.js + p5.js 繽紛低多邊形浮島與膠囊角色</title> <!-- 設定網頁標題 -->
+  <style> /* 內嵌 CSS 樣式表開始 */
+    body { margin: 0; padding: 0; overflow: hidden; background-color: #a8d8ea; } /* 移除預設邊距、隱藏捲軸並設定淺藍背景色 */
+    canvas { display: block; } /* 讓畫布以區塊元素顯示以消除底部空隙 */
+  </style> <!-- 內嵌 CSS 樣式表結束 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script> <!-- 引入 p5.js 核心函式庫 -->
+  <script src="https://unpkg.com/three@0.147.0/build/three.min.js"></script> <!-- 引入穩定支援 CapsuleGeometry 與全域 THREE 的 r147 版函式庫 -->
+</head> <!-- 網頁標頭區塊結束 -->
+<body> <!-- 網頁主體區塊開始 -->
+  <script src="scene.js"></script> <!-- 優先載入負責 3D 物件與場景建構的 scene.js -->
+  <script src="sketch.js"></script> <!-- 接著載入負責 p5.js 生命週期與主迴圈的 sketch.js -->
+</body> <!-- 網頁主體區塊結束 -->
+</html> <!-- HTML 文件結束 -->
